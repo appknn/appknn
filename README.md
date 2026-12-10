@@ -22,7 +22,7 @@ As a Software Developer with the Dry Bean Breeding & Computational Biology Progr
 
 A responsive portfolio built with React, TypeScript, and CSS. Projects are rendered from structured data, and the site respects reduced-motion preferences. Vitest and React Testing Library cover project rendering and navigation, and GitHub Actions runs those checks before deploying to GitHub Pages.
 
-[View the live site](https://appknn.com)
+[Check out the repo](https://github.com/appknn/new_website)
 
 ### [Pomodoro Timer](https://github.com/appknn/pomodoro-timer)
 
