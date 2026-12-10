@@ -18,7 +18,7 @@ As a Software Developer with the Dry Bean Breeding & Computational Biology Progr
 
 ## Completed Projects
 
-### [Personal Website](https://github.com/appknn/new_website)
+### [Personal Website](https://appknn.github.io/new_website/)
 
 A responsive portfolio built with React, TypeScript, and CSS. Projects are rendered from structured data, and the site respects reduced-motion preferences. Vitest and React Testing Library cover project rendering and navigation, and GitHub Actions runs those checks before deploying to GitHub Pages.
 
