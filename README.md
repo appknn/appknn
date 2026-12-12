@@ -1,5 +1,4 @@
 <div align="center">
-
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1B2A&height=190&section=header&text=Rahul%20Krishna&fontSize=52&fontColor=F4F7FB&fontAlignY=43&desc=Software%20Development%20%7C%20Data%20%7C%20Scientific%20Computing&descSize=14&descAlignY=67&descColor=8DB8E8" width="100%" alt="Rahul Krishna" />
 
   <p>
@@ -7,7 +6,6 @@
     &nbsp;·&nbsp;
     <a href="https://www.linkedin.com/in/rahul-krishna1401">LinkedIn</a>
   </p>
-
 </div>
 
 ## About
@@ -17,6 +15,10 @@ I'm a developer with experience building Python backends, working with SQL, and 
 As a Software Developer with the Dry Bean Breeding & Computational Biology Program, I worked on **BeanGPT**, a yield-prediction tool for breeders. I maintained its Python backend, helped cut the runtime of key routines by 40%, and built R and SQL pipelines to clean and validate more than 50,000 records.
 
 ## Completed Projects
+
+### [Warehouse Sortation Simulator](https://github.com/appknn/warehouse-sortation-simulator)
+
+A Python simulator that routes parcels to their assigned warehouse chutes and sends them to an exception queue when the assigned chute is blocked. The API stores routing decisions in PostgreSQL and returns the existing result when an event ID is resubmitted. Docker Compose runs the API and database together.
 
 ### [Personal Website](https://appknn.github.io/new_website/)
 
@@ -30,9 +32,11 @@ A Python and PyQt6 desktop app that switches automatically between focus session
 
 ## In Progress
 
-### [Warehouse Sortation Simulator](https://github.com/appknn/warehouse-sortation-simulator)
+### BioGraph
 
-A simulator for routing packages through a warehouse sorting workflow.
+A biomedical knowledge graph explorer in early development. I'm designing it to help researchers explore relationships among genes, proteins, diseases, drugs, and pathways, and trace those relationships back to their sources.
+
+The planned stack includes Vue 3 and TypeScript for the interactive graph, a Node.js GraphQL API, Neo4j for graph storage, PostgreSQL, and Python for data ingestion.
 
 ## Technical Stack
 
