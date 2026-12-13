@@ -32,7 +32,7 @@ A Python and PyQt6 desktop app that switches automatically between focus session
 
 ## In Progress
 
-### BioGraph
+### [BioGraph](https://github.com/appknn/biograph.git)
 
 A biomedical knowledge graph explorer in early development. I'm designing it to help researchers explore relationships among genes, proteins, diseases, drugs, and pathways, and trace those relationships back to their sources.
 
